@@ -1,7 +1,6 @@
 from pydantic import BaseModel
 from datetime import datetime
 
-
 class Post(BaseModel):
     body: str
     id: int
@@ -20,9 +19,11 @@ class User(BaseModel):
     bio: str | None = None
     admin: bool = False
 
+
 class PostStatus(BaseModel):
-  code: int = 200
-  success: bool = True
-  msg: str = ""
-  type: str | None = None
-  obj: Post | BaseModel | None = None
+    code: int = 200
+    success: bool = True
+    msg: str = ""
+    type: str | None = None
+    obj: Post | BaseModel | None = None
+
